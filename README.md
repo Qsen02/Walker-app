@@ -14,7 +14,7 @@ This is mobile app for tracking your daily steps and water that you drink and me
 - `MongoDB compass` for database.
 - `Typescript` global installed.
 - `Ngrok` installed on your computer.
-- `Expo go` installed on your mobile phone.
+- `Expo go` installed on your mobile phone. (Project requires SDK 58)
 # How to start client and server
 - Server: You can start server with command `npm start` and the server is listening on port 3000. Next in another terminal run command `ngrok http 3000` for exposing port 3000 in public URL. Next copy these URL on the console.
 - Client: After you copied public URL in `src/api/requester.ts` set variable `host` with value of the public URL. Next in terminal run command `npm start` and you must see QR code in console, with Expo Go scan this code and you must see the mobile app.
